@@ -1,0 +1,99 @@
+{
+  "duration": 10,
+  "total_frames": 300,
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.5,
+      "scene": "Ulan",
+      "action": "Kuting sa kalsada, lumingon at tumalon sa tuntungan.",
+      "camera": "Slow push toward the open step",
+      "lighting": "Amber on wet asphalt, indigo sky",
+      "sound": "splash and first meow",
+      "props": [
+        "Tala jeepney",
+        "blue cap",
+        "earmuffs"
+      ],
+      "cast": [
+        "Muning"
+      ]
+    },
+    {
+      "start": 2.5,
+      "end": 5.1,
+      "scene": "Lihim",
+      "action": "Tulog si Kiro. Itinuro ni Mai ang kuting.",
+      "camera": "Widen as the kitten approaches",
+      "lighting": "Gold bulbs, cool opening",
+      "sound": "pizzicato steps",
+      "props": [
+        "Tala jeepney",
+        "blue cap",
+        "earmuffs"
+      ],
+      "cast": [
+        "Mai",
+        "Kiro",
+        "Muning"
+      ]
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "scene": "Talon",
+      "action": "Dumapa ang kuting at lumundag sa cap.",
+      "camera": "Tilt up and follow left through the arc",
+      "lighting": "Backlight on ears",
+      "sound": "rising score, boink",
+      "props": [
+        "Tala jeepney",
+        "blue cap",
+        "earmuffs"
+      ],
+      "cast": [
+        "Mai",
+        "Kiro",
+        "Muning"
+      ]
+    },
+    {
+      "start": 6.1,
+      "end": 7.7,
+      "scene": "Gulat",
+      "action": "Nagulat si Kiro, nagpagpag ang kuting.",
+      "camera": "Impact recoil then close hold",
+      "lighting": "Light edge on cap",
+      "sound": "water shake",
+      "props": [
+        "Tala jeepney",
+        "blue cap",
+        "earmuffs"
+      ],
+      "cast": [
+        "Mai",
+        "Kiro",
+        "Muning"
+      ]
+    },
+    {
+      "start": 7.7,
+      "end": 10,
+      "scene": "Sakay",
+      "action": "Natulog sa sumbrero ang kuting, nagtawanan ang dalawa.",
+      "camera": "Ease back to both seats",
+      "lighting": "Sparkles against warm shadows",
+      "sound": "second meow, decay",
+      "props": [
+        "Tala jeepney",
+        "blue cap",
+        "earmuffs"
+      ],
+      "cast": [
+        "Mai",
+        "Kiro",
+        "Muning"
+      ]
+    }
+  ]
+}
